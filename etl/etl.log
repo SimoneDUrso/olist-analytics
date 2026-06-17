@@ -1,0 +1,597 @@
+2026-06-12 14:44:34,399 - INFO - Spark avviato
+2026-06-12 14:44:34,400 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-12 14:44:37,262 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-12 14:44:38,076 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-12 14:44:38,078 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:44:38,079 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-12 14:44:41,114 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-12 14:44:41,114 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-12 14:44:43,115 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-12 14:44:45,064 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-12 14:44:45,066 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:44:45,067 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-12 14:45:01,592 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-12 14:45:01,593 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-12 14:45:02,236 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-12 14:45:03,510 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-12 14:45:04,549 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-12 14:45:04,550 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:04,551 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:08,652 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-12 14:45:08,652 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-12 14:45:09,065 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-12 14:45:09,553 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-12 14:45:09,555 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:09,555 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:10,942 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-12 14:45:10,942 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-12 14:45:11,690 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-12 14:45:12,936 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-12 14:45:12,938 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:12,939 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:17,768 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-12 14:45:17,768 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-12 14:45:18,199 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-12 14:45:18,980 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-12 14:45:18,984 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:18,984 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:23,366 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-12 14:45:23,367 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-12 14:45:23,922 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-12 14:45:25,143 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-12 14:45:25,145 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:25,146 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:29,703 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-12 14:45:29,703 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-12 14:45:30,049 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-12 14:45:30,653 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-12 14:45:30,655 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto per il load
+2026-06-12 14:45:30,656 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-12 14:45:39,003 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-12 14:45:39,003 - INFO - ETL completato
+2026-06-12 14:45:39,004 - INFO - ===== RIEPILOGO ETL =====
+2026-06-12 14:45:39,004 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-12 14:45:39,004 - INFO - HOST: oracle-xe
+2026-06-12 14:45:39,004 - INFO - PORT: 1521
+2026-06-12 14:45:39,005 - INFO - SERVICE: xepdb1
+2026-06-12 14:45:39,005 - INFO - USER: OLIST_USER
+2026-06-12 14:45:39,005 - INFO - RAW_PATH: /app/data/raw
+2026-06-12 14:45:39,005 - INFO - Arresto Spark...
+2026-06-12 14:45:39,361 - INFO - Spark fermato
+2026-06-12 14:45:39,363 - INFO - Closing down clientserver connection
+2026-06-14 14:04:31,806 - INFO - Spark avviato
+2026-06-14 14:04:31,808 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:04:36,804 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:04:37,861 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:04:37,864 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:04:37,865 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:04:43,566 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:04:43,567 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:04:47,361 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:04:51,359 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:04:51,363 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:04:51,365 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:05:23,862 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:05:23,862 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:05:24,957 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:05:27,943 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:05:29,967 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 14:05:29,968 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:05:29,969 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 14:05:43,623 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 14:05:43,624 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 14:05:44,066 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 14:05:44,737 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 14:05:44,740 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:05:44,740 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 14:05:50,687 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 14:05:50,688 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 14:05:52,059 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:05:54,135 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:05:54,139 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:05:54,140 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 14:06:06,951 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 14:06:06,952 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 14:06:07,745 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:06:08,863 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:06:08,868 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:06:08,868 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 14:06:21,608 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 14:06:21,608 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 14:06:22,678 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 14:06:24,471 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 14:06:24,475 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:06:24,475 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 14:06:45,587 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 14:06:45,588 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 14:06:46,203 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 14:06:47,113 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 14:06:47,115 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto per il load
+2026-06-14 14:06:47,116 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 14:06:53,890 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-14 14:06:53,890 - INFO - ETL completato
+2026-06-14 14:06:53,891 - INFO - ===== RIEPILOGO ETL =====
+2026-06-14 14:06:53,891 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-14 14:06:53,891 - INFO - HOST: oracle-xe
+2026-06-14 14:06:53,892 - INFO - PORT: 1521
+2026-06-14 14:06:53,892 - INFO - SERVICE: xepdb1
+2026-06-14 14:06:53,892 - INFO - USER: OLIST_USER
+2026-06-14 14:06:53,893 - INFO - RAW_PATH: /app/data/raw
+2026-06-14 14:06:53,893 - INFO - Arresto Spark...
+2026-06-14 14:06:54,261 - INFO - Spark fermato
+2026-06-14 14:06:54,264 - INFO - Closing down clientserver connection
+2026-06-14 14:36:12,836 - INFO - Spark avviato
+2026-06-14 14:36:12,836 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:36:16,865 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:36:17,966 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:36:17,969 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 14:36:17,970 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset
+2026-06-14 14:36:19,688 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:36:19,688 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:36:23,992 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:36:23,993 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:36:27,899 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:36:30,650 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:36:30,653 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 14:36:30,654 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset
+2026-06-14 14:36:37,791 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:36:37,792 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:36:54,995 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:36:54,996 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:36:56,178 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:36:57,827 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:37:02,837 - INFO - Spark avviato
+2026-06-14 14:37:02,838 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:37:05,976 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:37:07,150 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:37:07,154 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 14:37:07,154 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset
+2026-06-14 14:37:08,715 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:37:08,716 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:37:12,331 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:37:12,331 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:37:15,404 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:37:18,439 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:37:18,444 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 14:37:18,445 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset
+2026-06-14 14:37:26,360 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:37:26,360 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:37:46,894 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:37:46,894 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:37:47,978 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:37:49,908 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:37:51,522 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 14:37:51,524 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-14 14:37:51,524 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset
+2026-06-14 14:37:55,632 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:37:55,634 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 14:38:10,545 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 14:38:10,545 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 14:38:11,235 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 14:38:11,757 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 14:38:11,760 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-14 14:38:11,761 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset
+2026-06-14 14:38:13,033 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:38:13,034 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 14:38:16,927 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 14:38:16,928 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 14:38:18,452 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:38:20,464 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:38:20,467 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-14 14:38:20,467 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset
+2026-06-14 14:38:25,331 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:38:25,332 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 14:38:38,646 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 14:38:38,646 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 14:38:39,345 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:38:40,446 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:38:40,449 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-14 14:38:40,450 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset
+2026-06-14 14:38:42,943 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:38:42,943 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 14:38:54,543 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 14:38:54,545 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 14:38:55,580 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 14:38:57,422 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 14:38:57,427 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-14 14:38:57,428 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset
+2026-06-14 14:39:01,648 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:39:01,648 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 14:39:08,431 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 14:39:08,432 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 14:39:09,051 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 14:39:09,957 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 14:39:09,959 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-14 14:39:09,960 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset
+2026-06-14 14:39:11,742 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:39:11,742 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 14:39:15,708 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-14 14:39:15,709 - INFO - ETL completato
+2026-06-14 14:39:15,709 - INFO - ===== RIEPILOGO ETL =====
+2026-06-14 14:39:15,709 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-14 14:39:15,710 - INFO - HOST: oracle-xe
+2026-06-14 14:39:15,710 - INFO - PORT: 1521
+2026-06-14 14:39:15,711 - INFO - SERVICE: xepdb1
+2026-06-14 14:39:15,711 - INFO - USER: OLIST_USER
+2026-06-14 14:39:15,711 - INFO - RAW_PATH: /app/data/raw
+2026-06-14 14:39:15,711 - INFO - PROCESSED_PATH: /app/data/processed
+2026-06-14 14:39:15,711 - INFO - Arresto Spark...
+2026-06-14 14:39:15,893 - INFO - Spark fermato
+2026-06-14 14:39:15,896 - INFO - Closing down clientserver connection
+2026-06-14 14:41:04,107 - INFO - Spark avviato
+2026-06-14 14:41:04,108 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:41:07,532 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:41:08,505 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:41:08,510 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 14:41:08,510 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset
+2026-06-14 14:41:09,850 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:41:09,854 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:41:13,695 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:41:13,696 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:41:17,800 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:41:21,748 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:41:21,752 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 14:41:21,753 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset
+2026-06-14 14:41:30,636 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:41:30,637 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:41:49,142 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:41:49,142 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:41:50,187 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:41:51,974 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:41:53,631 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 14:41:53,633 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-14 14:41:53,633 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset
+2026-06-14 14:41:57,961 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:41:57,962 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 14:42:11,317 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 14:42:11,318 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 14:42:11,850 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 14:42:12,463 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 14:42:12,467 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-14 14:42:12,467 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset
+2026-06-14 14:42:13,803 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:42:13,805 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 14:42:17,299 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 14:42:17,303 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 14:42:18,667 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:42:20,295 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:42:20,298 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-14 14:42:20,299 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset
+2026-06-14 14:42:24,827 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:42:24,828 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 14:42:39,138 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 14:42:39,138 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 14:42:39,954 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:42:41,059 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:42:41,063 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-14 14:42:41,063 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset
+2026-06-14 14:42:44,084 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:42:44,085 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 14:42:55,061 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 14:42:55,061 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 14:42:55,979 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 14:42:57,742 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 14:42:57,745 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-14 14:42:57,747 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset
+2026-06-14 14:43:02,222 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:43:02,223 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 14:43:17,602 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 14:43:17,607 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 14:43:18,184 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 14:43:19,332 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 14:43:19,336 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-14 14:43:19,337 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset
+2026-06-14 14:43:21,349 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:43:21,350 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 14:43:32,778 - INFO - Spark avviato
+2026-06-14 14:43:32,779 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:43:36,167 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:43:37,143 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:43:37,145 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 14:43:37,146 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset
+2026-06-14 14:43:38,679 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:43:38,679 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:43:42,297 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:43:42,297 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:43:45,114 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:43:48,602 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:43:48,605 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 14:43:48,605 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset
+2026-06-14 14:43:57,939 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:43:57,940 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:44:19,465 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:44:19,466 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:44:20,596 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:44:22,357 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:44:24,007 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 14:44:24,012 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-14 14:44:24,013 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset
+2026-06-14 14:44:28,553 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:44:28,555 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 14:44:43,623 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 14:44:43,624 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 14:44:44,009 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 14:44:44,570 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 14:44:44,573 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-14 14:44:44,574 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset
+2026-06-14 14:44:46,101 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:44:46,102 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 14:44:49,994 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 14:44:49,994 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 14:44:51,042 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:44:52,751 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:44:52,755 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-14 14:44:52,756 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset
+2026-06-14 14:44:57,804 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:44:57,805 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 14:45:08,560 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 14:45:08,561 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 14:45:09,302 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:45:10,244 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:45:10,247 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-14 14:45:10,247 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset
+2026-06-14 14:45:12,654 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:45:12,659 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 14:45:21,551 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 14:45:21,552 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 14:45:22,319 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 14:45:24,306 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 14:45:24,309 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-14 14:45:24,309 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset
+2026-06-14 14:45:28,627 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:45:28,628 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 14:45:40,266 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 14:45:40,267 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 14:45:40,866 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 14:45:41,742 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 14:45:41,745 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-14 14:45:41,749 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset
+2026-06-14 14:45:43,917 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:45:43,918 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 14:45:53,115 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-14 14:45:53,116 - INFO - ETL completato
+2026-06-14 14:45:53,116 - INFO - ===== RIEPILOGO ETL =====
+2026-06-14 14:45:53,117 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-14 14:45:53,117 - INFO - HOST: oracle-xe
+2026-06-14 14:45:53,118 - INFO - PORT: 1521
+2026-06-14 14:45:53,118 - INFO - SERVICE: xepdb1
+2026-06-14 14:45:53,118 - INFO - USER: OLIST_USER
+2026-06-14 14:45:53,119 - INFO - RAW_PATH: /app/data/raw
+2026-06-14 14:45:53,119 - INFO - PROCESSED_PATH: /app/data/processed
+2026-06-14 14:45:53,119 - INFO - Arresto Spark...
+2026-06-14 14:45:53,340 - INFO - Spark fermato
+2026-06-14 14:45:53,346 - INFO - Closing down clientserver connection
+2026-06-14 14:51:53,775 - INFO - Spark avviato
+2026-06-14 14:51:53,776 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 14:51:56,989 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 14:51:57,942 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 14:51:57,945 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 14:51:57,946 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset.csv
+2026-06-14 14:51:59,440 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:51:59,441 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 14:52:03,095 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 14:52:03,095 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 14:52:06,498 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 14:52:10,260 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 14:52:10,263 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 14:52:10,263 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset.csv
+2026-06-14 14:52:18,360 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:52:18,361 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 14:52:36,655 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 14:52:36,655 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 14:52:37,623 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 14:52:39,371 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 14:52:41,029 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 14:52:41,031 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-14 14:52:41,031 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset.csv
+2026-06-14 14:52:44,599 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:52:44,599 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 14:53:00,695 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 14:53:00,696 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 14:53:01,228 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 14:53:01,860 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 14:53:01,864 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-14 14:53:01,867 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset.csv
+2026-06-14 14:53:03,341 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:53:03,341 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 14:53:06,951 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 14:53:06,955 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 14:53:07,878 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:53:09,527 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:53:09,529 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-14 14:53:09,529 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset.csv
+2026-06-14 14:53:14,013 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:53:14,014 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 14:53:32,048 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 14:53:32,048 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 14:53:32,728 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 14:53:33,838 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 14:53:33,841 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-14 14:53:33,841 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset.csv
+2026-06-14 14:53:36,948 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:53:36,948 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 14:53:48,365 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 14:53:48,366 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 14:53:49,444 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 14:53:51,639 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 14:53:51,642 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-14 14:53:51,642 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset.csv
+2026-06-14 14:53:55,008 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:53:55,009 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 14:54:07,385 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 14:54:07,386 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 14:54:08,185 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 14:54:09,049 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 14:54:09,050 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-14 14:54:09,051 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset.csv
+2026-06-14 14:54:11,007 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 14:54:11,007 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 14:54:20,424 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-14 14:54:20,425 - INFO - ETL completato
+2026-06-14 14:54:20,426 - INFO - ===== RIEPILOGO ETL =====
+2026-06-14 14:54:20,426 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-14 14:54:20,427 - INFO - HOST: oracle-xe
+2026-06-14 14:54:20,427 - INFO - PORT: 1521
+2026-06-14 14:54:20,428 - INFO - SERVICE: xepdb1
+2026-06-14 14:54:20,429 - INFO - USER: OLIST_USER
+2026-06-14 14:54:20,429 - INFO - RAW_PATH: /app/data/raw
+2026-06-14 14:54:20,430 - INFO - PROCESSED_PATH: /app/data/processed
+2026-06-14 14:54:20,430 - INFO - Arresto Spark...
+2026-06-14 14:54:20,863 - INFO - Spark fermato
+2026-06-14 14:54:20,869 - INFO - Closing down clientserver connection
+2026-06-14 17:12:32,150 - INFO - Spark avviato
+2026-06-14 17:12:32,189 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-14 17:12:36,124 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-14 17:12:37,263 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-14 17:12:37,265 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-14 17:12:37,266 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset.csv
+2026-06-14 17:12:38,549 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:12:38,549 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-14 17:12:42,807 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-14 17:12:42,807 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-14 17:12:46,232 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-14 17:12:49,535 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-14 17:12:49,538 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-14 17:12:49,538 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset.csv
+2026-06-14 17:12:57,695 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:12:57,696 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-14 17:13:16,044 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-14 17:13:16,048 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-14 17:13:16,942 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-14 17:13:18,775 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-14 17:13:20,137 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-14 17:13:20,140 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-14 17:13:20,140 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset.csv
+2026-06-14 17:13:23,345 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:13:23,345 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-14 17:13:28,051 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-14 17:13:28,051 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-14 17:13:28,364 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-14 17:13:28,895 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-14 17:13:28,897 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-14 17:13:28,898 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset.csv
+2026-06-14 17:13:30,282 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:13:30,283 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-14 17:13:31,877 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-14 17:13:31,878 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-14 17:13:33,131 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-14 17:13:35,172 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 17:13:35,174 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-14 17:13:35,174 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset.csv
+2026-06-14 17:13:39,492 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:13:39,492 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-14 17:13:45,206 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-14 17:13:45,207 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-14 17:13:45,894 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-14 17:13:46,744 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-14 17:13:46,747 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-14 17:13:46,747 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset.csv
+2026-06-14 17:13:48,644 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:13:48,645 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-14 17:13:52,298 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-14 17:13:52,299 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-14 17:13:53,185 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-14 17:13:54,650 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-14 17:13:54,652 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-14 17:13:54,652 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset.csv
+2026-06-14 17:13:57,417 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:13:57,418 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-14 17:14:02,468 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-14 17:14:02,469 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-14 17:14:03,049 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-14 17:14:03,865 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-14 17:14:03,867 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-14 17:14:03,868 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset.csv
+2026-06-14 17:14:05,561 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-14 17:14:05,561 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-14 17:14:16,869 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-14 17:14:16,870 - INFO - ETL completato
+2026-06-14 17:14:16,871 - INFO - ===== RIEPILOGO ETL =====
+2026-06-14 17:14:16,872 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-14 17:14:16,872 - INFO - HOST: oracle-xe
+2026-06-14 17:14:16,873 - INFO - PORT: 1521
+2026-06-14 17:14:16,874 - INFO - SERVICE: xepdb1
+2026-06-14 17:14:16,874 - INFO - USER: OLIST_USER
+2026-06-14 17:14:16,875 - INFO - RAW_PATH: /app/data/raw
+2026-06-14 17:14:16,876 - INFO - PROCESSED_PATH: /app/data/processed
+2026-06-14 17:14:16,876 - INFO - Arresto Spark...
+2026-06-14 17:14:17,134 - INFO - Spark fermato
+2026-06-14 17:14:17,136 - INFO - Closing down clientserver connection
+2026-06-15 06:49:48,418 - INFO - Spark avviato
+2026-06-15 06:49:48,419 - INFO - Inizio elaborazione file: olist_sellers_dataset.csv | Tabella: OLIST_SELLERS_DATASET
+2026-06-15 06:49:52,640 - INFO - OLIST_SELLERS_DATASET - Righe iniziali: 3095
+2026-06-15 06:49:53,978 - INFO - OLIST_SELLERS_DATASET - Righe dopo cleaning: 3095
+2026-06-15 06:49:53,980 - INFO - OLIST_SELLERS_DATASET - Schema trasformato pronto
+2026-06-15 06:49:53,986 - INFO - OLIST_SELLERS_DATASET - Inizio export CSV in /app/data/processed/olist_sellers_dataset.csv
+2026-06-15 06:49:55,339 - INFO - OLIST_SELLERS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:49:55,340 - INFO - OLIST_SELLERS_DATASET - Inizio load su Oracle
+2026-06-15 06:49:58,532 - INFO - OLIST_SELLERS_DATASET - Caricata correttamente
+2026-06-15 06:49:58,533 - INFO - Inizio elaborazione file: olist_geolocation_dataset.csv | Tabella: OLIST_GEOLOCATION_DATASET
+2026-06-15 06:50:01,867 - INFO - OLIST_GEOLOCATION_DATASET - Righe iniziali: 1000163
+2026-06-15 06:50:04,330 - INFO - OLIST_GEOLOCATION_DATASET - Righe dopo cleaning: 1000163
+2026-06-15 06:50:04,332 - INFO - OLIST_GEOLOCATION_DATASET - Schema trasformato pronto
+2026-06-15 06:50:04,338 - INFO - OLIST_GEOLOCATION_DATASET - Inizio export CSV in /app/data/processed/olist_geolocation_dataset.csv
+2026-06-15 06:50:09,246 - INFO - OLIST_GEOLOCATION_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:50:09,247 - INFO - OLIST_GEOLOCATION_DATASET - Inizio load su Oracle
+2026-06-15 06:50:25,871 - INFO - OLIST_GEOLOCATION_DATASET - Caricata correttamente
+2026-06-15 06:50:25,872 - INFO - Inizio elaborazione file: olist_order_reviews_dataset.csv | Tabella: OLIST_ORDER_REVIEWS_DATASET
+2026-06-15 06:50:26,638 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe iniziali: 99224
+2026-06-15 06:50:27,870 - INFO - OLIST_ORDER_REVIEWS_DATASET - Righe dopo cleaning: 98410
+2026-06-15 06:50:28,849 - INFO - OLIST_ORDER_REVIEWS_DATASET - review_creation_date NULL: 0
+2026-06-15 06:50:28,850 - INFO - OLIST_ORDER_REVIEWS_DATASET - Schema trasformato pronto
+2026-06-15 06:50:28,851 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio export CSV in /app/data/processed/olist_order_reviews_dataset.csv
+2026-06-15 06:50:31,926 - INFO - OLIST_ORDER_REVIEWS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:50:31,926 - INFO - OLIST_ORDER_REVIEWS_DATASET - Inizio load su Oracle
+2026-06-15 06:50:41,131 - INFO - OLIST_ORDER_REVIEWS_DATASET - Caricata correttamente
+2026-06-15 06:50:41,131 - INFO - Inizio elaborazione file: olist_products_dataset.csv | Tabella: OLIST_PRODUCTS_DATASET
+2026-06-15 06:50:41,425 - INFO - OLIST_PRODUCTS_DATASET - Righe iniziali: 32951
+2026-06-15 06:50:41,880 - INFO - OLIST_PRODUCTS_DATASET - Righe dopo cleaning: 32951
+2026-06-15 06:50:41,882 - INFO - OLIST_PRODUCTS_DATASET - Schema trasformato pronto
+2026-06-15 06:50:41,883 - INFO - OLIST_PRODUCTS_DATASET - Inizio export CSV in /app/data/processed/olist_products_dataset.csv
+2026-06-15 06:50:43,024 - INFO - OLIST_PRODUCTS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:50:43,024 - INFO - OLIST_PRODUCTS_DATASET - Inizio load su Oracle
+2026-06-15 06:50:44,180 - INFO - OLIST_PRODUCTS_DATASET - Caricata correttamente
+2026-06-15 06:50:44,180 - INFO - Inizio elaborazione file: olist_orders_dataset.csv | Tabella: OLIST_ORDERS_DATASET
+2026-06-15 06:50:44,886 - INFO - OLIST_ORDERS_DATASET - Righe iniziali: 99441
+2026-06-15 06:50:46,239 - INFO - OLIST_ORDERS_DATASET - Righe dopo cleaning: 99441
+2026-06-15 06:50:46,242 - INFO - OLIST_ORDERS_DATASET - Schema trasformato pronto
+2026-06-15 06:50:46,243 - INFO - OLIST_ORDERS_DATASET - Inizio export CSV in /app/data/processed/olist_orders_dataset.csv
+2026-06-15 06:50:49,108 - INFO - OLIST_ORDERS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:50:49,108 - INFO - OLIST_ORDERS_DATASET - Inizio load su Oracle
+2026-06-15 06:50:59,579 - INFO - OLIST_ORDERS_DATASET - Caricata correttamente
+2026-06-15 06:50:59,579 - INFO - Inizio elaborazione file: olist_customers_dataset.csv | Tabella: OLIST_CUSTOMERS_DATASET
+2026-06-15 06:51:00,097 - INFO - OLIST_CUSTOMERS_DATASET - Righe iniziali: 99441
+2026-06-15 06:51:00,796 - INFO - OLIST_CUSTOMERS_DATASET - Righe dopo cleaning: 99441
+2026-06-15 06:51:00,799 - INFO - OLIST_CUSTOMERS_DATASET - Schema trasformato pronto
+2026-06-15 06:51:00,799 - INFO - OLIST_CUSTOMERS_DATASET - Inizio export CSV in /app/data/processed/olist_customers_dataset.csv
+2026-06-15 06:51:02,356 - INFO - OLIST_CUSTOMERS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:51:02,356 - INFO - OLIST_CUSTOMERS_DATASET - Inizio load su Oracle
+2026-06-15 06:51:05,951 - INFO - OLIST_CUSTOMERS_DATASET - Caricata correttamente
+2026-06-15 06:51:05,951 - INFO - Inizio elaborazione file: olist_order_items_dataset.csv | Tabella: OLIST_ORDER_ITEMS_DATASET
+2026-06-15 06:51:06,536 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe iniziali: 112650
+2026-06-15 06:51:07,713 - INFO - OLIST_ORDER_ITEMS_DATASET - Righe dopo cleaning: 112650
+2026-06-15 06:51:07,715 - INFO - OLIST_ORDER_ITEMS_DATASET - Schema trasformato pronto
+2026-06-15 06:51:07,716 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio export CSV in /app/data/processed/olist_order_items_dataset.csv
+2026-06-15 06:51:09,853 - INFO - OLIST_ORDER_ITEMS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:51:09,853 - INFO - OLIST_ORDER_ITEMS_DATASET - Inizio load su Oracle
+2026-06-15 06:51:24,217 - INFO - OLIST_ORDER_ITEMS_DATASET - Caricata correttamente
+2026-06-15 06:51:24,218 - INFO - Inizio elaborazione file: olist_order_payments_dataset.csv | Tabella: OLIST_ORDER_PAYMENTS_DATASET
+2026-06-15 06:51:24,680 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe iniziali: 103886
+2026-06-15 06:51:25,278 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Righe dopo cleaning: 103886
+2026-06-15 06:51:25,280 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Schema trasformato pronto
+2026-06-15 06:51:25,281 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio export CSV in /app/data/processed/olist_order_payments_dataset.csv
+2026-06-15 06:51:26,456 - INFO - OLIST_ORDER_PAYMENTS_DATASET - CSV trasformato salvato correttamente
+2026-06-15 06:51:26,456 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Inizio load su Oracle
+2026-06-15 06:51:33,351 - INFO - OLIST_ORDER_PAYMENTS_DATASET - Caricata correttamente
+2026-06-15 06:51:33,351 - INFO - ETL completato
+2026-06-15 06:51:33,352 - INFO - ===== RIEPILOGO ETL =====
+2026-06-15 06:51:33,352 - INFO - Tutte le tabelle sono state caricate correttamente
+2026-06-15 06:51:33,352 - INFO - HOST: oracle-xe
+2026-06-15 06:51:33,353 - INFO - PORT: 1521
+2026-06-15 06:51:33,353 - INFO - SERVICE: xepdb1
+2026-06-15 06:51:33,353 - INFO - USER: OLIST_USER
+2026-06-15 06:51:33,353 - INFO - RAW_PATH: /app/data/raw
+2026-06-15 06:51:33,354 - INFO - PROCESSED_PATH: /app/data/processed
+2026-06-15 06:51:33,354 - INFO - Arresto Spark...
+2026-06-15 06:51:33,856 - INFO - Spark fermato
+2026-06-15 06:51:33,860 - INFO - Closing down clientserver connection
