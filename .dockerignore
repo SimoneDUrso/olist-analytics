@@ -1,0 +1,24 @@
+# virtual env
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.pyc
+
+# git
+.git/
+.gitignore
+
+# airflow
+airflow/logs/
+
+# notebook
+notebooks/
+
+# dati trasformati
+data/processed/
+
+# log
+*.log

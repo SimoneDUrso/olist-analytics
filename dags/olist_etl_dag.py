@@ -1,9 +1,6 @@
 from datetime import datetime, timedelta
 from airflow import DAG
 from airflow.providers.docker.operators.docker import DockerOperator
-from airflow.operators.python import PythonOperator
-import oracledb
-import os
 
 default_args = {
     "owner": "olist",
@@ -12,58 +9,97 @@ default_args = {
     "email_on_failure": False,
 }
 
+DISABLE_SQL = """
+import oracledb
+conn = oracledb.connect(user='OLIST_USER', password='OlistPass2024', dsn='oracle-xe:1521/XEPDB1')
+cur = conn.cursor()
+constraints = [
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_ORDERS'),
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_PRODUCTS'),
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_SELLERS'),
+    ('OLIST_ORDER_PAYMENTS_DATASET', 'FK_PAYMENTS_ORDERS'),
+    ('OLIST_ORDER_REVIEWS_DATASET', 'FK_REVIEWS_ORDERS'),
+    ('OLIST_ORDERS_DATASET', 'FK_ORDERS_CUSTOMERS'),
+]
+for table, fk in constraints:
+    cur.execute(f'ALTER TABLE {table} DISABLE CONSTRAINT {fk}')
+    print(f'DISABLE: {table} {fk}')
+conn.commit()
+conn.close()
+"""
+
+ENABLE_SQL = """
+import oracledb
+conn = oracledb.connect(user='OLIST_USER', password='OlistPass2024', dsn='oracle-xe:1521/XEPDB1')
+cur = conn.cursor()
+constraints = [
+    ('OLIST_ORDERS_DATASET', 'FK_ORDERS_CUSTOMERS'),
+    ('OLIST_ORDER_REVIEWS_DATASET', 'FK_REVIEWS_ORDERS'),
+    ('OLIST_ORDER_PAYMENTS_DATASET', 'FK_PAYMENTS_ORDERS'),
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_SELLERS'),
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_PRODUCTS'),
+    ('OLIST_ORDER_ITEMS_DATASET', 'FK_ITEMS_ORDERS'),
+]
+for table, fk in constraints:
+    cur.execute(f'ALTER TABLE {table} ENABLE CONSTRAINT {fk}')
+    print(f'ENABLE: {table} {fk}')
+conn.commit()
+conn.close()
+"""
+
 with DAG(
     dag_id="olist_etl",
     default_args=default_args,
-    schedule="0 6 * * *",  # FIX: schedule_interval -> schedule
+    schedule="0 6 * * *",
     start_date=datetime(2024, 1, 1),
     catchup=False,
     tags=["olist", "etl"],
 ) as dag:
-    extract = DockerOperator(
-        task_id="extract",
-        image="olist-analytics-etl:latest",
-        command="python etl/etl_extract.py",
+    disable_constraints = DockerOperator(
+        task_id="disable_constraints",
+        image="olist-analytics-spark-etl:latest",
+        command=f'python -c "{DISABLE_SQL}"',
         network_mode="olist-analytics_default",
         auto_remove=True,
+        docker_url="unix://var/run/docker.sock",
     )
 
-    transform = DockerOperator(
-        task_id="transform",
-        image="olist-analytics-etl:latest",
-        command="python etl/etl_transform.py",
+    run_etl = DockerOperator(
+        task_id="run_etl",
+        image="olist-analytics-spark-etl:latest",
+        command="python etl/main.py",
         network_mode="olist-analytics_default",
         auto_remove=True,
+        docker_url="unix://var/run/docker.sock",
     )
 
-    load = DockerOperator(
-        task_id="load",
-        image="olist-analytics-etl:latest",
-        command="python etl/etl_load.py",
+    enable_constraints = DockerOperator(
+        task_id="enable_constraints",
+        image="olist-analytics-spark-etl:latest",
+        command=f'python -c "{ENABLE_SQL}"',
         network_mode="olist-analytics_default",
         auto_remove=True,
+        docker_url="unix://var/run/docker.sock",
     )
 
-    def _quality_check():
-        conn = oracledb.connect(
-            user=os.getenv("ORACLE_USER"),
-            password=os.getenv("ORACLE_PASSWORD"),
-            dsn=os.getenv("ORACLE_DSN"),
-        )
-        cur = conn.cursor()
-
-        cur.execute("SELECT COUNT(*) FROM orders")
-        count = cur.fetchone()[0]
-
-        # ✅ FIX: simbolo > corretto (non HTML)
-        assert count > 90000, f"Row count basso: {count}"
-
-        conn.close()
-
-    quality_check = PythonOperator(
+    quality_check = DockerOperator(
         task_id="quality_check",
-        python_callable=_quality_check,
+        image="olist-analytics-spark-etl:latest",
+        command="""
+        python -c "
+import oracledb
+conn = oracledb.connect(user='OLIST_USER', password='OlistPass2024', dsn='oracle-xe:1521/XEPDB1')
+cur = conn.cursor()
+cur.execute('SELECT COUNT(*) FROM OLIST_ORDERS_DATASET')
+count = cur.fetchone()[0]
+assert count > 90000, f'Row count basso: {count}'
+conn.close()
+print('OK QUALITY CHECK:', count)
+"
+        """,
+        network_mode="olist-analytics_default",
+        auto_remove=True,
+        docker_url="unix://var/run/docker.sock",
     )
 
-    # ✅ FIX: simboli >> corretti
-    extract >> transform >> load >> quality_check
+    disable_constraints >> run_etl >> enable_constraints >> quality_check

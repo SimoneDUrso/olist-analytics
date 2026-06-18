@@ -106,9 +106,13 @@ def export_to_single_csv(df, final_csv_path: str):
 
 
 def main():
+    JDBC_JAR = "/app/etl/jars/ojdbc11-23.9.0.25.07.jar"
+
     spark = (
         SparkSession.builder.appName("Olist Raw ETL")
-        .config("spark.jars", "/app/etl/jars/ojdbc11-23.9.0.25.07.jar")
+        .config("spark.jars", JDBC_JAR)
+        .config("spark.driver.extraClassPath", JDBC_JAR)
+        .config("spark.executor.extraClassPath", JDBC_JAR)
         .getOrCreate()
     )
 

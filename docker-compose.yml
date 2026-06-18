@@ -1,76 +1,110 @@
-version: '3.8'
-
 services:
+
   oracle-xe:
     image: gvenzl/oracle-xe:21-slim
+
     environment:
       ORACLE_PASSWORD: ${ORACLE_PASSWORD}
-      ORACLE_DATABASE: OLISTDB
+      ORACLE_DATABASE: XEPDB1
+      APP_USER: ${ORACLE_USER}
+      APP_USER_PASSWORD: ${ORACLE_PASSWORD}
+
     ports:
       - "1521:1521"
+
     volumes:
       - oracle_data:/opt/oracle/oradata
       - ./sql:/docker-entrypoint-initdb.d
+
     healthcheck:
       test: ["CMD", "healthcheck.sh"]
       interval: 30s
       timeout: 10s
       retries: 10
 
+
   spark-etl:
+
     build:
       context: .
       dockerfile: docker/Dockerfile.etl
+
     volumes:
       - ./data:/app/data
       - ./etl:/app/etl
+
     env_file:
       - .env
-    depends_on:
-      oracle-xe:
-        condition: service_started
-    command: python etl/main.py
 
-  airflow-init:
-    image: apache/airflow:2.9.1
     depends_on:
       oracle-xe:
         condition: service_healthy
+
+    command: python etl/main.py
+
+
+  airflow-init:
+
+    image: apache/airflow:2.9.1
+
+    depends_on:
+      oracle-xe:
+        condition: service_healthy
+
     environment:
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
       AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+
     volumes:
       - ./dags:/opt/airflow/dags
-      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow:/opt/airflow
       - /var/run/docker.sock:/var/run/docker.sock
-    entrypoint: airflow db init
+
+    command: airflow db init
+
 
   airflow-webserver:
+
     image: apache/airflow:2.9.1
+
     depends_on:
       - airflow-init
+
     ports:
       - "8080:8080"
+
     volumes:
       - ./dags:/opt/airflow/dags
-      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow:/opt/airflow
       - /var/run/docker.sock:/var/run/docker.sock
+
     environment:
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+
     command: airflow webserver
 
+
   airflow-scheduler:
+
     image: apache/airflow:2.9.1
+
     depends_on:
       - airflow-init
+
     volumes:
       - ./dags:/opt/airflow/dags
-      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow:/opt/airflow
       - /var/run/docker.sock:/var/run/docker.sock
+
     environment:
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+
     command: airflow scheduler
 
+
 volumes:
+
   oracle_data:
